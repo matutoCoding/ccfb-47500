@@ -1,0 +1,20 @@
+{
+  "name": "coldstore-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "立体冷库气流与结霜仿真系统 (TypeScript + WebGPU)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:smoke": "node test/smoke.mjs",
+    "test:perf": "node test/perf.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "0.1.74",
+    "playwright": "^1.65.2",
+    "typescript": "5.9.3",
+    "vite": "8.4.1"
+  }
+}
